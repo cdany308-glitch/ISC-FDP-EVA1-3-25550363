@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="NUEMERO DE CONTROL"/>
+        <attribute name="authors" value="acer"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-26 05:37:22 p. m."/>
+        <attribute name="created" value="YWNlcjtEQU5ZU0FOOzIwMjUtMDgtMjY7MDU6MTI6MjkgcC4gbS47MjQxMw=="/>
+        <attribute name="edited" value="YWNlcjtEQU5ZU0FOOzIwMjUtMDgtMjY7MDU6Mzc6MjIgcC4gbS47MTsyNTIx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;NOMBRE DEL ESTUDIANTE&quot;" newline="False"/>
+            <output expression="&quot;DANIEL AGUIRRE CRUZ&quot;" newline="True"/>
+            <output expression="&quot;N&#218;MERO DE CONTROL&quot;" newline="False"/>
+            <output expression="&quot;25550363&quot;" newline="True"/>
+            <output expression="&quot;EDAD&quot;" newline="False"/>
+            <output expression="&quot;22&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
